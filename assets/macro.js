@@ -259,7 +259,7 @@
     var src = data.source ? (' · 来源：' + data.source) : '';
     $('meta').textContent = '重要美国宏观数据 · 默认显示当月 · 数据更新于 ' + data.generated_at + src;
     $('footerMeta').textContent = '月历按北京时间 · 单击选中、双击有数据的日子看详情 · ' +
-      '预测值目前仅 FOMC 有利率概率，其余公布后回填 · ' + data.generated_at;
+      '预测值公布后回填，FOMC 利率概率不抓取 · ' + data.generated_at;
     renderLegend(); renderCalendar(); renderDay();
   }
 
