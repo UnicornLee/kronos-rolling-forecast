@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 08:37",
+  "generated_at": "2026-11-29 13:16",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -167,27 +167,9 @@
       "time_et": "12-09 14:00 ET",
       "status": "scheduled",
       "previous": "4%",
-      "probabilities": [
-        {
-          "label": "维持 5.25–5.50%",
-          "p": 0.31
-        },
-        {
-          "label": "降息 25bp",
-          "p": 0.64
-        },
-        {
-          "label": "降息 50bp",
-          "p": 0.04
-        },
-        {
-          "label": "加息 25bp",
-          "p": 0.01
-        }
-      ],
-      "prob_note": "手工维护示例，下次 FOMC 前更新",
       "source": "showmytrades+seed",
-      "raw_title": "Fed Interest Rate Decision"
+      "raw_title": "Fed Interest Rate Decision",
+      "note": "利率概率需人工维护：CME FedWatch 无免费接口，不在自动抓取范围"
     },
     {
       "date": "2026-12-11",

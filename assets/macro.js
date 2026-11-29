@@ -42,13 +42,7 @@
     { date:'2026-12-04', code:'NFP', name:'美国 11月非农就业', time_bj:'21:30', time_et:'08:30 ET', status:'scheduled',
       forecast:'+15万', previous:'+12.8万' },
     { date:'2026-12-10', code:'FOMC', name:'美联储 FOMC 利率决议', time_bj:'03:00', time_et:'12-09 14:00 ET', status:'scheduled',
-      previous:'5.25%–5.50%',
-      probabilities:[
-        {label:'维持 5.25–5.50%', p:0.31},
-        {label:'降息 25bp', p:0.64},
-        {label:'降息 50bp', p:0.04},
-        {label:'加息 25bp', p:0.01}
-      ] },
+      previous:'4%' },
     { date:'2026-12-10', code:'CPI', name:'美国 11月 CPI 同比', time_bj:'21:30', time_et:'08:30 ET', status:'scheduled',
       forecast:'3.0%', previous:'3.1%' },
     { date:'2026-12-11', code:'PPI', name:'美国 11月 PPI 同比', time_bj:'21:30', time_et:'08:30 ET', status:'scheduled',
@@ -81,6 +75,7 @@
         '%）。美元与实际利率趋弱 → 利多黄金、加密；若最终不降息，预期差会反向打脸。' };
       if (hike >= 0.3) return { dir:'bear', text:'市场给了加息 ' + (hike*100).toFixed(0) +
         '% 的概率。美元与实际利率上行 → 利空黄金、加密。' };
+      if (!probs.length) return { dir:'flat', text:'没有可用的市场定价数据，方向未定；重点看声明措辞与点阵图。' };
       return { dir:'flat', text:'利率路径分歧大、以维持为主，方向性不强；重点看声明措辞与点阵图。' };
     }
     // 已公布：实际 vs 预期
@@ -215,6 +210,7 @@
         '<span>预期 <b>' + esc(ev.forecast || '—') + '</b></span>' +
         '<span>前值 <b>' + esc(ev.previous || '—') + '</b></span>' +
         '</div>';
+      if (ev.note) body += '<p class="dim">' + esc(ev.note) + '</p>';
     }
     body += '<div class="ev-analysis ' + dirCls + '"><b>' + dirTxt + '</b> · ' + an.text + '</div>';
     return head + meta + body;
