@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var state = { data: null, sym: 'XAUT', norm: true };
+  var state = { data: null, sym: 'BTC', norm: true };
   var SYMS = ['BTC', 'ETH', 'XAUT'];
   var PROXIES = ['DGS2', 'DGS10', 'DFII10', 'T10Y2Y', 'DTWEXBGS', 'VIXCLS', 'FNG', 'NDX'];
 

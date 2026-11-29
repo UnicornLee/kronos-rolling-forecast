@@ -44,6 +44,7 @@
 html, body {
   margin: 0;
   padding: 0;
+  height: 100%;
   background: var(--bg-soft);
   color: var(--text);
   font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
@@ -54,7 +55,7 @@ html, body {
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
 /* ---------- shell + sidenav ---------- */
-.shell { display: flex; align-items: flex-start; min-height: 100vh; }
+.shell { display: flex; align-items: stretch; height: 100vh; overflow: hidden; }
 
 .sidenav {
   position: sticky;
@@ -117,10 +118,20 @@ html, body {
 .navfoot a { display: inline-block; padding: 8px 10px; color: var(--text-3); text-decoration: none; white-space: nowrap; }
 .navfoot a:hover { color: var(--accent); }
 
-.content { flex: 1 1 auto; min-width: 0; }
+.content {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 100vh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
 
 /* ---------- header ---------- */
 .top {
+  position: sticky;
+  top: 0;
+  z-index: 20;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
   padding: 26px 0 22px;
@@ -325,8 +336,6 @@ th {
   text-transform: none;
   border-bottom: 1px solid var(--line-strong);
   background: transparent;
-  position: sticky;
-  top: 0;
 }
 th:first-child, td:first-child { text-align: left; }
 tbody tr:hover td { background: var(--bg-soft); }
@@ -375,9 +384,14 @@ code {
 }
 
 @media (max-width: 900px) {
-  .shell { display: block; }
+  html, body { height: auto; }
+  .shell { display: block; height: auto; overflow: visible; }
+  .content { height: auto; overflow-y: visible; }
+  .top { position: static; }
   .sidenav {
-    position: static;
+    position: sticky;
+    top: 0;
+    z-index: 30;
     width: auto;
     height: auto;
     flex-direction: row;
@@ -479,13 +493,14 @@ code {
 .modal-backdrop { position: fixed; inset: 0; background: rgba(10,14,20,.55); z-index: 50;
   display: flex; align-items: center; justify-content: center; padding: 20px; }
 .modal-backdrop[hidden] { display: none; }
-.modal { width: min(620px, 100%); max-height: 84vh; overflow-y: auto; background: var(--card);
+.modal { width: min(620px, 100%); max-height: 84vh; background: var(--card);
   border: 1px solid var(--line-strong); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.3);
-  padding: 20px 22px 22px; }
+  padding: 20px 22px 22px; display: flex; flex-direction: column; overflow: hidden; }
 .modal-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px;
-  border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 16px; }
+  flex: none; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 0; }
+.modal-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain;
+  padding-top: 16px; padding-right: 4px; }
 .modal-head h3 { margin: 0; font-size: 17px; }
-.modal-sub { font-size: 12px; color: var(--text-3); margin-top: 4px; }
 .modal-close { font-size: 24px; line-height: 1; border: 0; background: transparent; color: var(--text-3);
   cursor: pointer; padding: 2px 8px; border-radius: 8px; }
 .modal-close:hover { background: var(--bg-soft); color: var(--text); }
@@ -494,8 +509,10 @@ code {
   .cal-grid { gap: 4px; }
   .cal-cell { min-height: 62px; padding: 6px; border-radius: 8px; }
   .cal-cell.is-selected { padding: 5px; }
-  .cal-tag { font-size: 12px; }
-  .cal-dots { left: 6px; bottom: 5px; }
+  /* 窄屏格子放不下中文标签，只留彩色圆点（每格有 title，双击看详情有全名） */
+  .cal-tags { display: none; }
+  .cal-badge { display: none; }
+  .cal-dots { left: auto; right: 5px; bottom: 5px; }
   .cal-wd { font-size: 12px; }
   .prob-row > span:first-child { width: 96px; }
 }

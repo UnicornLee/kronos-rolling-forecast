@@ -232,9 +232,9 @@
 
   function openModal(date, evs) {
     $('modalTitle').textContent = date + ' · 数据详情';
-    $('modalSub').textContent = '双击打开 · 北京时间口径 · 已公布=实际值 / 未来=预测值或概率';
     $('modalBody').innerHTML = '<div class="ev-list">' + evs.map(evRow).join('') + '</div>';
     $('modal').hidden = false;
+    $('modalBody').scrollTop = 0;
   }
   function closeModal() { $('modal').hidden = true; }
 
