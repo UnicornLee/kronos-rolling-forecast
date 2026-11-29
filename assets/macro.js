@@ -123,8 +123,17 @@
     return { dir: bullish ? 'bull' : 'bear', text:text };
   }
 
+  // 同一天的多个事件按北京时间先后排。
+  // 这个顺序是唯一的排序点：圆点（左→右）、中文标签（上→下）、
+  // 当日详情和详情弹窗（上→下）全部走这里，保持一致。
+  // time_bj 是 "HH:MM"，同一天内字典序 == 时间序；缺时间（如手工录入项）
+  // 排到最后，避免插在已公布事件前面。
   function eventsOn(date) {
-    return state.data.events.filter(function (e) { return e.date === date; });
+    return state.data.events.filter(function (e) { return e.date === date; })
+      .sort(function (a, b) {
+        var ta = a.time_bj || '99:99', tb = b.time_bj || '99:99';
+        return ta < tb ? -1 : (ta > tb ? 1 : 0);
+      });
   }
 
   function renderLegend() {
