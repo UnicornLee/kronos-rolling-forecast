@@ -13,6 +13,8 @@
   --warn: #b8860b;
   --bad: #c0392b;
   --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 4px 16px rgba(16, 24, 40, .06);
+  --sb-thumb: #cbd2dd;
+  --sb-thumb-hover: #aeb8c7;
   --cal-past-bg: #f4f6f8;
   --cal-today-bg: #e2f3e9;
   --cal-today-num: #14539f;
@@ -33,6 +35,8 @@
     --warn: #e5b95c;
     --bad: #f08a7d;
     --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 4px 16px rgba(0, 0, 0, .3);
+    --sb-thumb: #3a4452;
+    --sb-thumb-hover: #4d596a;
     --cal-past-bg: #20262e;
     --cal-today-bg: #143026;
     --cal-today-num: #7db4ff;
@@ -51,6 +55,19 @@ html, body {
         "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
+
+/* 细圆滚动条：颜色跟随深浅色主题，作用于页面内容区与弹窗正文等所有滚动容器 */
+* { scrollbar-width: thin; scrollbar-color: var(--sb-thumb) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-track { background: transparent; }
+*::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb);
+  border: 2px solid transparent;          /* 让 thumb 与轨道之间留缝，更纤细 */
+  border-radius: 999px;                    /* 全圆角 */
+  background-clip: padding-box;            /* 关键：border 区域不填色，圆角才生效 */
+}
+*::-webkit-scrollbar-thumb:hover { background: var(--sb-thumb-hover); background-clip: padding-box; }
+*::-webkit-scrollbar-corner { background: transparent; }
 
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
 
