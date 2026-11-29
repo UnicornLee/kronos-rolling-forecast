@@ -411,7 +411,7 @@
           '区间 ' + d.start + ' → ' + d.end + ' ｜ 提前 ' + d.lag_days +
           ' 天对齐 ｜ ' + d.generated_at + '（' + d.timezone + '）';
         document.getElementById('footerMeta').textContent =
-          '数据源：FRED 六个利率/汇率序列 · alternative.me 情绪指数 · Yahoo 纳指｜回测：Kronos-base 12 窗口｜生成于 ' + d.generated_at;
+          '数据源：美国财政部收益率曲线 · CBOE VIX · Yahoo 美元指数/纳指 · alternative.me 情绪指数｜回测：Kronos-base 12 窗口｜生成于 ' + d.generated_at;
 
         renderVerdict(d);
         renderProxyTable(d);
