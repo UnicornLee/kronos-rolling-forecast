@@ -1,0 +1,49 @@
+{
+  "timezone": "Asia/Shanghai (UTC+8)",
+  "meeting": "2026-12-09",
+  "source": "Kalshi Trade API v2 · KXFEDDECISION-26DEC",
+  "source_url": "https://kalshi.com/fed-rate-odds",
+  "probabilities": [
+    {
+      "key": "hike_25",
+      "label": "加息 25bp",
+      "pct": 92.1
+    },
+    {
+      "key": "hike_gt25",
+      "label": "加息 >25bp",
+      "pct": 2.5
+    },
+    {
+      "key": "hold",
+      "label": "维持不变",
+      "pct": 4.4
+    },
+    {
+      "key": "cut_25",
+      "label": "降息 25bp",
+      "pct": 0.5
+    },
+    {
+      "key": "cut_gt25",
+      "label": "降息 >25bp",
+      "pct": 0.5
+    }
+  ],
+  "news_refs": [
+    {
+      "date": "2026-11-27",
+      "source": "CME FedWatch（新闻转述）",
+      "text": "12 月加息 25bp 概率约 99%，2027 年 1 月再加息概率约 64%",
+      "url": "https://thoibaonganhang.vn/fed-se-tang-lai-suat-nhieu-nhu-thi-truong-ky-vong-191375.html"
+    },
+    {
+      "date": "2026-11-20",
+      "source": "CME FedWatch / Polymarket（新闻转述）",
+      "text": "12 月加息 25bp 概率约 91.5%，较此前 100% 回落；2027 年 1 月再加息约 62.5%",
+      "url": "https://www.hkej.com/instantnews/international/article/4571180"
+    }
+  ],
+  "note": "Kalshi 概率来自真实交易市场合约价格（bid/ask 中点）；CME FedWatch 无免费接口，仅引用新闻转述。两者口径不同，以 Kalshi 实时值为准。",
+  "generated_at": "2026-11-29 15:51"
+}

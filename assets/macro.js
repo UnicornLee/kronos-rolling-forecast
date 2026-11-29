@@ -53,7 +53,7 @@
       forecast:'2.8%', previous:'2.8%' }
   ];
 
-  var state = { data:null, year:0, month:0, selected:TODAY };
+  var state = { data:null, odds:null, year:0, month:0, selected:TODAY };
 
   function $(id) { return document.getElementById(id); }
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
@@ -63,18 +63,37 @@
     return ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'})[c]; }); }
 
   // 规则生成利多利空：返回 bull/bear 文案 + 净方向
+  // FOMC 概率：优先 Kalshi 实时数据（data/fomc_odds.json），兼容旧的 ev.probabilities
+  function fomcOdds(ev) {
+    if (state.odds && state.odds.probabilities && state.odds.probabilities.length) {
+      return { probs: state.odds.probabilities.map(function (p) {
+                 return { label: p.label, p: p.pct / 100 };
+               }),
+               generated_at: state.odds.generated_at,
+               source: state.odds.source,
+               source_url: state.odds.source_url,
+               news_refs: state.odds.news_refs || [],
+               note: state.odds.note || '' };
+    }
+    if (ev.probabilities && ev.probabilities.length) {
+      return { probs: ev.probabilities, generated_at: '', source: '手工维护', news_refs: [] };
+    }
+    return null;
+  }
+
   function analyze(ev) {
     var code = ev.code;
     if (code === 'FOMC') {
-      var probs = ev.probabilities || [];
+      var o = fomcOdds(ev);
+      var probs = o ? o.probs : [];
       var cut = (probs.filter(function (p) { return /降息/.test(p.label); })
                       .reduce(function (a, p) { return a + p.p; }, 0));
       var hike = (probs.filter(function (p) { return /加息/.test(p.label); })
                        .reduce(function (a, p) { return a + p.p; }, 0));
       if (cut >= 0.5) return { dir:'bull', text:'市场定价偏向降息（合计 ' + (cut*100).toFixed(0) +
         '%）。美元与实际利率趋弱 → 利多黄金、加密；若最终不降息，预期差会反向打脸。' };
-      if (hike >= 0.3) return { dir:'bear', text:'市场给了加息 ' + (hike*100).toFixed(0) +
-        '% 的概率。美元与实际利率上行 → 利空黄金、加密。' };
+      if (hike >= 0.3) return { dir:'bear', text:'市场定价偏向加息（合计 ' + (hike*100).toFixed(0) +
+        '%）。美元与实际利率上行 → 利空黄金、加密；若最终不加息，预期差会反向打脸。' };
       if (!probs.length) return { dir:'flat', text:'没有可用的市场定价数据，方向未定；重点看声明措辞与点阵图。' };
       return { dir:'flat', text:'利率路径分歧大、以维持为主，方向性不强；重点看声明措辞与点阵图。' };
     }
@@ -196,14 +215,30 @@
     var meta = '<div class="ev-meta">' + esc(ev.date) + ' ' + esc(ev.time_bj || '') + '（北京） · ' +
       esc(ev.time_et || '') + '</div>';
     var body = '';
-    if (ev.probabilities) {
+    var odds = (ev.code === 'FOMC') ? fomcOdds(ev) : null;
+    if (odds) {
       body += '<div class="prob-list">';
-      ev.probabilities.forEach(function (p) {
+      odds.probs.forEach(function (p) {
         body += '<div class="prob-row"><span>' + esc(p.label) + '</span>' +
           '<span class="prob-bar"><i style="width:' + (p.p * 100).toFixed(1) + '%"></i></span>' +
           '<b>' + (p.p * 100).toFixed(0) + '%</b></div>';
       });
       body += '</div>';
+      // 来源与时间：Kalshi 实时 API
+      body += '<p class="dim prob-src">来源：' + esc(odds.source) +
+        (odds.generated_at ? ' · 更新于 ' + esc(odds.generated_at) : '') +
+        (odds.source_url ? ' · <a href="' + esc(odds.source_url) + '" target="_blank" rel="noopener">查看</a>' : '') +
+        '</p>';
+      // CME FedWatch 新闻转述（口径不同，单列）
+      if (odds.news_refs && odds.news_refs.length) {
+        body += '<div class="prob-news"><b>新闻里的 CME FedWatch（口径不同，仅供参考）</b>';
+        odds.news_refs.forEach(function (r) {
+          body += '<div class="news-row"><span class="dim">' + esc(r.date) + ' · ' + esc(r.source) + '</span>' +
+            '<span>' + esc(r.text) + (r.url ? ' · <a href="' + esc(r.url) + '" target="_blank" rel="noopener">原文</a>' : '') + '</span></div>';
+        });
+        body += '</div>';
+      }
+      if (odds.note) body += '<p class="dim">' + esc(odds.note) + '</p>';
     } else {
       body += '<div class="ev-nums">' +
         '<span>实际 <b>' + esc(ev.actual || '—') + '</b></span>' +
@@ -259,7 +294,7 @@
     var src = data.source ? (' · 来源：' + data.source) : '';
     $('meta').textContent = '重要美国宏观数据 · 默认显示当月 · 数据更新于 ' + data.generated_at + src;
     $('footerMeta').textContent = '月历按北京时间 · 单击选中、双击有数据的日子看详情 · ' +
-      '预测值公布后回填，FOMC 利率概率不抓取 · ' + data.generated_at;
+      'FOMC 利率概率来自 Kalshi 预测市场 · ' + data.generated_at;
     renderLegend(); renderCalendar(); renderDay();
   }
 
@@ -271,6 +306,11 @@
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
       .then(function (d) { if (d && d.events && d.events.length) applyData(d); })
       .catch(function (e) { console.warn('macro.json 加载失败，沿用示例数据：', e); });
+    // FOMC 利率概率：Kalshi 实时数据，单独 fetch（失败不影响日历）
+    fetch('data/fomc_odds.json?t=' + Date.now(), { cache:'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (o) { if (o && o.probabilities) { state.odds = o; renderDay(); } })
+      .catch(function (e) { console.warn('fomc_odds.json 加载失败：', e); });
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);

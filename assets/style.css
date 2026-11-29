@@ -488,6 +488,16 @@ code {
 .prob-bar { flex: 1; height: 8px; border-radius: 4px; background: var(--bg-soft); overflow: hidden; }
 .prob-bar i { display: block; height: 100%; background: var(--accent); border-radius: 4px; }
 .prob-row b { width: 40px; text-align: right; font-variant-numeric: tabular-nums; }
+/* FOMC 概率来源与新闻转述 */
+.prob-src { margin: 8px 0 0 17px; font-size: 12px; }
+.prob-src a, .prob-news a { color: var(--accent); text-decoration: none; }
+.prob-src a:hover, .prob-news a:hover { text-decoration: underline; }
+.prob-news { margin: 12px 0 0 17px; padding: 10px 12px; border-left: 3px solid var(--accent);
+  background: var(--bg-soft); border-radius: 0 8px 8px 0; font-size: 13px; line-height: 1.55; }
+.prob-news > b { display: block; margin-bottom: 6px; color: var(--text-2); }
+.prob-news .news-row { margin-top: 5px; }
+.prob-news .news-row > .dim { display: block; font-size: 12px; }
+.prob-news .news-row > span:last-child { color: var(--text); }
 
 /* 弹窗 */
 .modal-backdrop { position: fixed; inset: 0; background: rgba(10,14,20,.55); z-index: 50;
