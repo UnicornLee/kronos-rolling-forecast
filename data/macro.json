@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 09:20",
+  "generated_at": "2026-12-01 12:16",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -120,7 +120,7 @@
       "time_bj": "23:00",
       "time_et": "12-04 10:00 ET",
       "status": "scheduled",
-      "forecast": "52.6",
+      "forecast": "52.5",
       "previous": "51.5",
       "source": "showmytrades",
       "raw_title": "Michigan Consumer Sentiment Index"
@@ -246,6 +246,16 @@
       "previous": "3.3%",
       "source": "showmytrades+seed",
       "raw_title": "Core Personal Consumption Expenditure - Price Index  YoY"
+    },
+    {
+      "date": "2026-12-30",
+      "code": "CLAIM",
+      "name": "美国初请失业金人数",
+      "time_bj": "21:30",
+      "time_et": "12-30 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Initial Jobless Claims"
     }
   ]
 }
