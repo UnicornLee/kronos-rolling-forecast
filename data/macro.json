@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 21:06",
+  "generated_at": "2026-12-02 22:00",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -258,6 +258,16 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims"
+    },
+    {
+      "date": "2027-01-01",
+      "code": "NFP",
+      "name": "美国 12月非农就业",
+      "time_bj": "21:30",
+      "time_et": "01-01 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Nonfarm Payrolls"
     }
   ]
 }
