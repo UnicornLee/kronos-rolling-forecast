@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 09:37",
+  "generated_at": "2026-12-02 11:21",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -95,11 +95,13 @@
       "name": "美国 11月 ISM 制造业 PMI",
       "time_bj": "23:00",
       "time_et": "12-01 10:00 ET",
-      "status": "scheduled",
+      "status": "released",
       "forecast": "55",
       "previous": "55.5",
       "source": "showmytrades",
-      "raw_title": "ISM Manufacturing PMI"
+      "raw_title": "ISM Manufacturing PMI",
+      "actual": "55.4",
+      "note": "实际值来自 ISM 官方报告（11月制造业 PMI 55.4，前值 55.5，预期 55.0，超预期）；ShowMyTrades 已过 6 小时回看窗口，此为新闻历史回补。"
     },
     {
       "date": "2026-12-03",
