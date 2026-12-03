@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 03:30",
+  "generated_at": "2026-12-03 22:00",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -109,11 +109,12 @@
       "name": "美国初请失业金人数",
       "time_bj": "21:30",
       "time_et": "12-03 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "forecast": "195K",
       "previous": "189K",
       "source": "showmytrades",
-      "raw_title": "Initial Jobless Claims"
+      "raw_title": "Initial Jobless Claims",
+      "actual": "181K"
     },
     {
       "date": "2026-12-04",
@@ -147,7 +148,8 @@
       "time_et": "12-10 08:30 ET",
       "status": "scheduled",
       "source": "showmytrades",
-      "raw_title": "Initial Jobless Claims"
+      "raw_title": "Initial Jobless Claims",
+      "previous": "181K"
     },
     {
       "date": "2026-12-10",
@@ -195,6 +197,17 @@
       "previous": "6.5%",
       "source": "showmytrades",
       "raw_title": "Producer Price Index YoY"
+    },
+    {
+      "date": "2026-12-16",
+      "code": "RETAIL",
+      "name": "美国 11月零售销售 环比",
+      "time_bj": "21:30",
+      "time_et": "12-16 08:30 ET",
+      "status": "scheduled",
+      "previous": "0.2%",
+      "source": "showmytrades",
+      "raw_title": "Retail Sales MoM"
     },
     {
       "date": "2026-12-17",
