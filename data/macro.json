@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 23:30",
+  "generated_at": "2026-12-05 03:30",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -151,7 +151,8 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims",
-      "previous": "181K"
+      "previous": "181K",
+      "forecast": "189K"
     },
     {
       "date": "2026-12-10",
@@ -160,7 +161,7 @@
       "time_bj": "21:30",
       "time_et": "12-10 08:30 ET",
       "status": "scheduled",
-      "forecast": "3.0%",
+      "forecast": "3.7%",
       "previous": "3.7%",
       "source": "showmytrades+seed",
       "raw_title": "Consumer Price Index YoY"
