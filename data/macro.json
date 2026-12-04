@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 22:00",
+  "generated_at": "2026-12-04 23:30",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -122,11 +122,12 @@
       "name": "密歇根消费者信心指数",
       "time_bj": "23:00",
       "time_et": "12-04 10:00 ET",
-      "status": "scheduled",
+      "status": "released",
       "forecast": "53",
       "previous": "51.5",
       "source": "showmytrades",
-      "raw_title": "Michigan Consumer Sentiment Index"
+      "raw_title": "Michigan Consumer Sentiment Index",
+      "actual": "55.7"
     },
     {
       "date": "2026-12-04",
@@ -134,11 +135,12 @@
       "name": "美国 11月非农就业",
       "time_bj": "21:30",
       "time_et": "12-04 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "forecast": "90K",
       "previous": "165K",
       "source": "showmytrades+seed",
-      "raw_title": "Nonfarm Payrolls"
+      "raw_title": "Nonfarm Payrolls",
+      "actual": "-6K"
     },
     {
       "date": "2026-12-10",
@@ -227,7 +229,8 @@
       "time_et": "12-18 10:00 ET",
       "status": "scheduled",
       "source": "showmytrades",
-      "raw_title": "Michigan Consumer Sentiment Index"
+      "raw_title": "Michigan Consumer Sentiment Index",
+      "previous": "55.7"
     },
     {
       "date": "2026-12-23",
@@ -281,7 +284,8 @@
       "time_et": "01-01 08:30 ET",
       "status": "scheduled",
       "source": "showmytrades",
-      "raw_title": "Nonfarm Payrolls"
+      "raw_title": "Nonfarm Payrolls",
+      "previous": "-6K"
     }
   ]
 }

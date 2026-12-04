@@ -7,17 +7,17 @@
     {
       "key": "hike_25",
       "label": "加息 25bp",
-      "pct": 94.0
+      "pct": 95.1
     },
     {
       "key": "hike_gt25",
       "label": "加息 >25bp",
-      "pct": 3.5
+      "pct": 1.5
     },
     {
       "key": "hold",
       "label": "维持不变",
-      "pct": 1.5
+      "pct": 2.5
     },
     {
       "key": "cut_25",
@@ -45,5 +45,5 @@
     }
   ],
   "note": "Kalshi 概率来自真实交易市场合约价格（bid/ask 中点）；CME FedWatch 无免费接口，仅引用新闻转述。两者口径不同，以 Kalshi 实时值为准。",
-  "generated_at": "2026-12-04 04:11"
+  "generated_at": "2026-12-04 23:30"
 }
