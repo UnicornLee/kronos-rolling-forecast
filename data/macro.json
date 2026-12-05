@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 22:00",
+  "generated_at": "2026-12-05 23:30",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -287,6 +287,17 @@
       "source": "showmytrades",
       "raw_title": "Nonfarm Payrolls",
       "previous": "-6K"
+    },
+    {
+      "date": "2027-01-04",
+      "code": "ISM",
+      "name": "美国 12月 ISM 制造业 PMI",
+      "time_bj": "23:00",
+      "time_et": "01-04 10:00 ET",
+      "status": "scheduled",
+      "previous": "55.4",
+      "source": "showmytrades",
+      "raw_title": "ISM Manufacturing PMI"
     }
   ]
 }
