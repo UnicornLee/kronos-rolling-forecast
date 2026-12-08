@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 14:27",
+  "generated_at": "2026-12-08 22:00",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -298,6 +298,16 @@
       "previous": "55.4",
       "source": "showmytrades",
       "raw_title": "ISM Manufacturing PMI"
+    },
+    {
+      "date": "2027-01-07",
+      "code": "CLAIM",
+      "name": "美国初请失业金人数",
+      "time_bj": "21:30",
+      "time_et": "01-07 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Initial Jobless Claims"
     }
   ]
 }
