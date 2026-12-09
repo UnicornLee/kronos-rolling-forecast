@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 23:30",
+  "generated_at": "2026-12-10 03:30",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -172,12 +172,13 @@
       "name": "美联储 FOMC 利率决议",
       "time_bj": "03:00",
       "time_et": "12-09 14:00 ET",
-      "status": "scheduled",
+      "status": "released",
       "previous": "4%",
       "source": "showmytrades+seed",
       "raw_title": "Fed Interest Rate Decision",
       "note": "利率概率需人工维护：CME FedWatch 无免费接口，不在自动抓取范围",
-      "forecast": "4.25%"
+      "forecast": "4.25%",
+      "actual": "4.25%"
     },
     {
       "date": "2026-12-11",
