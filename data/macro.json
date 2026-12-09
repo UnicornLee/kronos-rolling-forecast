@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 22:00",
+  "generated_at": "2026-12-09 23:30",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -308,6 +308,16 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims"
+    },
+    {
+      "date": "2027-01-08",
+      "code": "MICH",
+      "name": "密歇根消费者信心指数",
+      "time_bj": "23:00",
+      "time_et": "01-08 10:00 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Michigan Consumer Sentiment Index"
     }
   ]
 }
