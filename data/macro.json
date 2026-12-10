@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 16:17",
+  "generated_at": "2026-12-10 22:00",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -148,11 +148,12 @@
       "name": "美国初请失业金人数",
       "time_bj": "21:30",
       "time_et": "12-10 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims",
       "previous": "181K",
-      "forecast": "191K"
+      "forecast": "191K",
+      "actual": "193K"
     },
     {
       "date": "2026-12-10",
@@ -160,11 +161,12 @@
       "name": "美国 11月 CPI 同比",
       "time_bj": "21:30",
       "time_et": "12-10 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "forecast": "3.7%",
       "previous": "3.7%",
       "source": "showmytrades+seed",
-      "raw_title": "Consumer Price Index YoY"
+      "raw_title": "Consumer Price Index YoY",
+      "actual": "3.7%"
     },
     {
       "date": "2026-12-10",
@@ -221,7 +223,8 @@
       "time_et": "12-17 08:30 ET",
       "status": "scheduled",
       "source": "showmytrades",
-      "raw_title": "Initial Jobless Claims"
+      "raw_title": "Initial Jobless Claims",
+      "previous": "193K"
     },
     {
       "date": "2026-12-18",
