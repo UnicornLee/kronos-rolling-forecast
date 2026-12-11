@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
+  "generated_at": "2026-12-11 17:44",
+=======
   "generated_at": "2026-12-11 22:00",
+>>>>>>> d3c10d5 (data: 2026-12-11 22:00 宏观数据更新（Mac）)
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
