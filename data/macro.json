@@ -1,5 +1,9 @@
 {
-  "generated_at": "2026-12-15 22:40",
+<<<<<<< HEAD
+  "generated_at": "2026-12-11 17:44",
+=======
+  "generated_at": "2026-12-11 22:00",
+>>>>>>> d3c10d5 (data: 2026-12-11 22:00 宏观数据更新（Mac）)
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -199,12 +203,10 @@
       "name": "美国 11月 PPI 同比",
       "time_bj": "21:30",
       "time_et": "12-15 08:30 ET",
-      "status": "released",
+      "status": "scheduled",
       "previous": "6.5%",
       "source": "showmytrades",
-      "raw_title": "Producer Price Index YoY",
-      "forecast": "5.9%",
-      "actual": "5.7%"
+      "raw_title": "Producer Price Index YoY"
     },
     {
       "date": "2026-12-16",
@@ -215,8 +217,7 @@
       "status": "scheduled",
       "previous": "0.2%",
       "source": "showmytrades",
-      "raw_title": "Retail Sales MoM",
-      "forecast": "0%"
+      "raw_title": "Retail Sales MoM"
     },
     {
       "date": "2026-12-17",
@@ -227,8 +228,7 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims",
-      "previous": "193K",
-      "forecast": "194K"
+      "previous": "193K"
     },
     {
       "date": "2026-12-18",
@@ -239,8 +239,7 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Michigan Consumer Sentiment Index",
-      "previous": "55.7",
-      "forecast": "55.8"
+      "previous": "55.7"
     },
     {
       "date": "2026-12-23",
@@ -327,38 +326,6 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Michigan Consumer Sentiment Index"
-    },
-    {
-      "date": "2027-01-13",
-      "code": "PPI",
-      "name": "美国 12月 PPI 同比",
-      "time_bj": "21:30",
-      "time_et": "01-13 08:30 ET",
-      "status": "scheduled",
-      "source": "showmytrades",
-      "raw_title": "Producer Price Index YoY",
-      "previous": "5.7%"
-    },
-    {
-      "date": "2027-01-14",
-      "code": "CLAIM",
-      "name": "美国初请失业金人数",
-      "time_bj": "21:30",
-      "time_et": "01-14 08:30 ET",
-      "status": "scheduled",
-      "source": "showmytrades",
-      "raw_title": "Initial Jobless Claims"
-    },
-    {
-      "date": "2027-01-14",
-      "code": "CPI",
-      "name": "美国 12月 CPI 同比",
-      "time_bj": "21:30",
-      "time_et": "01-14 08:30 ET",
-      "status": "scheduled",
-      "previous": "3.7%",
-      "source": "showmytrades",
-      "raw_title": "Consumer Price Index YoY"
     }
   ]
 }
