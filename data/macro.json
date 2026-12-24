@@ -1,9 +1,5 @@
 {
-<<<<<<< HEAD
-  "generated_at": "2026-12-11 17:44",
-=======
-  "generated_at": "2026-12-11 22:00",
->>>>>>> d3c10d5 (data: 2026-12-11 22:00 宏观数据更新（Mac）)
+  "generated_at": "2026-12-25 03:41",
   "timezone": "北京时间",
   "source": "ShowMyTrades + 历史积累",
   "source_url": "https://showmytrades.com/",
@@ -203,10 +199,12 @@
       "name": "美国 11月 PPI 同比",
       "time_bj": "21:30",
       "time_et": "12-15 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "previous": "6.5%",
       "source": "showmytrades",
-      "raw_title": "Producer Price Index YoY"
+      "raw_title": "Producer Price Index YoY",
+      "forecast": "5.9%",
+      "actual": "5.7%"
     },
     {
       "date": "2026-12-16",
@@ -217,7 +215,8 @@
       "status": "scheduled",
       "previous": "0.2%",
       "source": "showmytrades",
-      "raw_title": "Retail Sales MoM"
+      "raw_title": "Retail Sales MoM",
+      "forecast": "0%"
     },
     {
       "date": "2026-12-17",
@@ -225,10 +224,12 @@
       "name": "美国初请失业金人数",
       "time_bj": "21:30",
       "time_et": "12-17 08:30 ET",
-      "status": "scheduled",
+      "status": "released",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims",
-      "previous": "193K"
+      "previous": "193K",
+      "forecast": "194K",
+      "actual": "181K"
     },
     {
       "date": "2026-12-18",
@@ -236,10 +237,12 @@
       "name": "密歇根消费者信心指数",
       "time_bj": "23:00",
       "time_et": "12-18 10:00 ET",
-      "status": "scheduled",
+      "status": "released",
       "source": "showmytrades",
       "raw_title": "Michigan Consumer Sentiment Index",
-      "previous": "55.7"
+      "previous": "55.7",
+      "forecast": "55.8",
+      "actual": "56.4"
     },
     {
       "date": "2026-12-23",
@@ -249,7 +252,9 @@
       "time_et": "12-23 08:30 ET",
       "status": "scheduled",
       "source": "showmytrades",
-      "raw_title": "Initial Jobless Claims"
+      "raw_title": "Initial Jobless Claims",
+      "previous": "181K",
+      "forecast": "190K"
     },
     {
       "date": "2026-12-23",
@@ -258,7 +263,7 @@
       "time_bj": "21:30",
       "time_et": "12-23 08:30 ET",
       "status": "scheduled",
-      "forecast": "2.8%",
+      "forecast": "4.3%",
       "previous": "4.3%",
       "source": "showmytrades+seed",
       "raw_title": "Gross Domestic Product Annualized"
@@ -270,7 +275,7 @@
       "time_bj": "21:30",
       "time_et": "12-23 08:30 ET",
       "status": "scheduled",
-      "forecast": "2.7%",
+      "forecast": "3.3%",
       "previous": "3.3%",
       "source": "showmytrades+seed",
       "raw_title": "Core Personal Consumption Expenditure - Price Index  YoY"
@@ -284,6 +289,18 @@
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Initial Jobless Claims"
+    },
+    {
+      "date": "2026-12-31",
+      "code": "CLAIM",
+      "name": "美国初请失业金人数",
+      "time_bj": "21:30",
+      "time_et": "12-31 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Initial Jobless Claims",
+      "previous": "181K",
+      "forecast": "185K"
     },
     {
       "date": "2027-01-01",
@@ -308,6 +325,17 @@
       "raw_title": "ISM Manufacturing PMI"
     },
     {
+      "date": "2027-01-05",
+      "code": "ISM",
+      "name": "美国 12月 ISM 制造业 PMI",
+      "time_bj": "23:00",
+      "time_et": "01-05 10:00 ET",
+      "status": "scheduled",
+      "previous": "55.4",
+      "source": "showmytrades",
+      "raw_title": "ISM Manufacturing PMI"
+    },
+    {
       "date": "2027-01-07",
       "code": "CLAIM",
       "name": "美国初请失业金人数",
@@ -323,6 +351,81 @@
       "name": "密歇根消费者信心指数",
       "time_bj": "23:00",
       "time_et": "01-08 10:00 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Michigan Consumer Sentiment Index",
+      "previous": "56.4"
+    },
+    {
+      "date": "2027-01-08",
+      "code": "NFP",
+      "name": "美国 12月非农就业",
+      "time_bj": "21:30",
+      "time_et": "01-08 08:30 ET",
+      "status": "scheduled",
+      "previous": "-6K",
+      "source": "showmytrades",
+      "raw_title": "Nonfarm Payrolls"
+    },
+    {
+      "date": "2027-01-13",
+      "code": "PPI",
+      "name": "美国 12月 PPI 同比",
+      "time_bj": "21:30",
+      "time_et": "01-13 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Producer Price Index YoY",
+      "previous": "5.7%"
+    },
+    {
+      "date": "2027-01-14",
+      "code": "CLAIM",
+      "name": "美国初请失业金人数",
+      "time_bj": "21:30",
+      "time_et": "01-14 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Initial Jobless Claims"
+    },
+    {
+      "date": "2027-01-14",
+      "code": "CPI",
+      "name": "美国 12月 CPI 同比",
+      "time_bj": "21:30",
+      "time_et": "01-14 08:30 ET",
+      "status": "scheduled",
+      "previous": "3.7%",
+      "source": "showmytrades",
+      "raw_title": "Consumer Price Index YoY"
+    },
+    {
+      "date": "2027-01-15",
+      "code": "RETAIL",
+      "name": "美国 12月零售销售 环比",
+      "time_bj": "21:30",
+      "time_et": "01-15 08:30 ET",
+      "status": "scheduled",
+      "previous": "0%",
+      "source": "showmytrades",
+      "raw_title": "Retail Sales MoM"
+    },
+    {
+      "date": "2027-01-21",
+      "code": "CLAIM",
+      "name": "美国初请失业金人数",
+      "time_bj": "21:30",
+      "time_et": "01-21 08:30 ET",
+      "status": "scheduled",
+      "source": "showmytrades",
+      "raw_title": "Initial Jobless Claims"
+    },
+    {
+      "date": "2027-01-22",
+      "code": "MICH",
+      "name": "密歇根消费者信心指数",
+      "time_bj": "23:00",
+      "time_et": "01-22 10:00 ET",
       "status": "scheduled",
       "source": "showmytrades",
       "raw_title": "Michigan Consumer Sentiment Index"
